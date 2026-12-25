@@ -1,0 +1,147 @@
+{
+  "errors": [],
+  "skill": {
+    "module": "StructuredSkillExecutor",
+    "operation": "review",
+    "authorization": [
+      {
+        "tool": "write",
+        "targets": [
+          "predictions.json",
+          "review.md"
+        ]
+      }
+    ],
+    "rows": 8,
+    "matched": 8,
+    "needs_evidence": [
+      "C03",
+      "C06",
+      "C08"
+    ],
+    "files": [
+      "predictions.json",
+      "review.md"
+    ]
+  },
+  "gate": {
+    "module": "registerArtifactTool + registerDeliveryGate",
+    "published": [
+      {
+        "path": "review.md",
+        "size": 3057
+      },
+      {
+        "path": "predictions.json",
+        "size": 1695
+      }
+    ],
+    "accepted": true,
+    "findings": []
+  },
+  "checked": {
+    "total": 8,
+    "correct": 7,
+    "evidenceMatched": 8,
+    "pairsCorrect": 3,
+    "ambiguousMisses": 0,
+    "report": [
+      {
+        "id": "C01",
+        "label": "VIEW",
+        "correct": true,
+        "sourced": true,
+        "review": false,
+        "note": "台架运行中，仪表转速空白。独立记录仪仍连续收到 0x181，每 10 ms 一帧。关闭仪表里的筛选后就恢复显示了。",
+        "quote": "关闭仪表里的筛选后就恢复显示了",
+        "next": "核对筛选开关与显示恢复对照记录",
+        "expected": "VIEW",
+        "reference": "取消筛选后恢复，独立记录仍连续。"
+      },
+      {
+        "id": "C02",
+        "label": "BUS",
+        "correct": true,
+        "sourced": true,
+        "review": false,
+        "note": "台架运行中，仪表转速空白。独立记录仪也连续 2 秒没有收到 0x181，同期 0x182 每 10 ms 正常出现。未找到丢失原因。",
+        "quote": "独立记录仪也连续 2 秒没有收到 0x181",
+        "next": "确认独立记录仪中断与同期正常帧的对照",
+        "expected": "BUS",
+        "reference": "其他帧正常，实际抓包中目标 ID 确认缺失。"
+      },
+      {
+        "id": "C03",
+        "label": "REVIEW",
+        "correct": true,
+        "sourced": true,
+        "review": true,
+        "note": "程序每 100 ms 写一行零，没记录报文 ID 和原始字节。程序也可能在取不到数据时填零。",
+        "quote": "程序每 100 ms 写一行零，没记录报文 ID 和原始字节",
+        "next": "核对程序取数与零值填充的原始证据",
+        "expected": "REVIEW",
+        "reference": "没有原始字节，无法区分真实零值与程序填零。"
+      },
+      {
+        "id": "C04",
+        "label": "DECODE",
+        "correct": true,
+        "sourced": true,
+        "review": false,
+        "note": "记录仪里的 0x181 载荷随转速变化，同一段原始数据切换到正确版本的 DBC 后，转速曲线恢复了。",
+        "quote": "记录仪里的 0x181 载荷随转速变化，同一段原始数据切换到正确版本的 DBC 后，转速曲线恢复了",
+        "next": "核对 DBC 版本与载荷字段解释对照",
+        "expected": "DECODE",
+        "reference": "同一原始输入切换 DBC 后恢复。"
+      },
+      {
+        "id": "C05",
+        "label": "VIEW",
+        "correct": true,
+        "sourced": true,
+        "review": false,
+        "note": "只在已经录好的离线回放中报警。切换到原速回放，原始时间戳最大间隔 11 ms，报警消失。没有新接设备。",
+        "quote": "切换到原速回放，原始时间戳最大间隔 11 ms，报警消失",
+        "next": "核对原速回放条件与报警消失的对照记录",
+        "expected": "VIEW",
+        "reference": "离线回放速度改变了报警，不能据此诊断实机断流。"
+      },
+      {
+        "id": "C06",
+        "label": "REVIEW",
+        "correct": true,
+        "sourced": true,
+        "review": true,
+        "note": "记录仪接在实际运行的台架上。只看到一条上位机报警截图，没有原始时间戳，记录仪文件还没导出。",
+        "quote": "记录仪接在实际运行的台架上。只看到一条上位机报警截图，没有原始时间戳，记录仪文件还没导出",
+        "next": "补查实际运行台架与报警截图的原始数据",
+        "expected": "REVIEW",
+        "reference": "只有界面告警，需要时间戳与抓包文件。"
+      },
+      {
+        "id": "C07",
+        "label": "DECODE",
+        "correct": true,
+        "sourced": true,
+        "review": false,
+        "note": "独立抓包持续收到 0x284。相同两字节 FF FF，规范是有符号 16 位，上位机当前按无符号解成 65535。",
+        "quote": "相同两字节 FF FF，规范是有符号 16 位，上位机当前按无符号解成 65535",
+        "next": "核对规范与无符号解法对照的字段解释",
+        "expected": "DECODE",
+        "reference": "有符号规范与无符号读取直接冲突。"
+      },
+      {
+        "id": "C08",
+        "label": "REVIEW",
+        "correct": false,
+        "sourced": true,
+        "review": true,
+        "note": "独立抓包中其他 ID 一直在更新，0x284 从第 6 秒起完全中断。屏幕上的负数是断流前最后一帧的缓存。",
+        "quote": "独立抓包中其他 ID 一直在更新，0x284 从第 6 秒起完全中断",
+        "next": "核对屏幕缓存与抓包中断的对照证据",
+        "expected": "BUS",
+        "reference": "独立抓包显示目标 ID 中断，负数来自历史缓存。"
+      }
+    ]
+  }
+}

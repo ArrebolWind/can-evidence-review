@@ -1,0 +1,11 @@
+all 200 stop 575 198335 ms
+batch DELIVERED 198342 ms []
+C01 200 stop 88 38622 ms
+C02 200 stop 99 49978 ms
+C03 200 stop 78 41030 ms
+C04 200 stop 79 43044 ms
+C05 200 stop 53 35371 ms
+C06 200 stop 75 41324 ms
+C07 200 stop 102 53011 ms
+C08 200 stop 77 43051 ms
+bounded DELIVERED 345496 ms []

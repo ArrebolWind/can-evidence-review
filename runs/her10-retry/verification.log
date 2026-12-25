@@ -1,0 +1,5 @@
+Reproduced JSON parse error on line 1 column 801
+Held without a score. ["Expected ',' or ']' after array element in JSON at position 800 (line 1 column 801)"]
+Retry differs only in the response format. No label choices, quotes or IDs were supplied by that schema.
+Raw response difference: only character 801 changed from U+0022 to U+0020.
+Verified identical settings and tickets plus exploratory prompt. {'total': 8, 'correct': 7, 'pairsCorrect': 3, 'evidenceMatched': 8, 'ambiguousMisses': 0}

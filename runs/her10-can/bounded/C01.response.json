@@ -1,0 +1,27 @@
+{
+  "name": "C01",
+  "status": 200,
+  "model": "Spark-X2.6-1.7B-Q4_K_M",
+  "finish": "stop",
+  "usage": {
+    "completion_tokens": 88,
+    "prompt_tokens": 372,
+    "total_tokens": 460,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 372,
+    "prompt_ms": 18365.541,
+    "prompt_per_token_ms": 49.36973387096774,
+    "prompt_per_second": 20.255324904395682,
+    "predicted_n": 88,
+    "predicted_ms": 20242.725,
+    "predicted_per_token_ms": 232.67499999999998,
+    "predicted_per_second": 4.297840335231546
+  },
+  "elapsedMs": 38622,
+  "content": "[{\"id\":\"C01\",\"label\":\"DECODE\",\"quote\":\"台架运行中，仪表转速空白。独立记录仪仍连续收到 0x181，每 10 ms 一帧。关闭仪表里的筛选后就恢复显示了。\",\"next\":\"核对 0x181 解码规则与字段解释，确认原始数据解码是否符合规则，验证字段解释是否与记录一致。\"}]"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "C02",
+  "status": 200,
+  "model": "Spark-X2.6-1.7B-Q4_K_M",
+  "finish": "stop",
+  "usage": {
+    "completion_tokens": 99,
+    "prompt_tokens": 402,
+    "total_tokens": 501,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 402,
+    "prompt_ms": 23667.415,
+    "prompt_per_token_ms": 58.87416666666667,
+    "prompt_per_second": 16.985378420076717,
+    "predicted_n": 99,
+    "predicted_ms": 26297.326,
+    "predicted_per_token_ms": 268.34006122448983,
+    "predicted_per_second": 3.72661463754908
+  },
+  "elapsedMs": 49978,
+  "content": "[{\"id\":\"C02\",\"label\":\"DECODE\",\"quote\":\"台架运行中，仪表转速空白。独立记录仪也连续 2 秒没有收到 0x181，同期 0x182 每 10 ms 正常出现。未找到丢失原因。\",\"next\":\"核对 0x181 与 0x182 的解码规则及字段解释，确认原始数据解码是否符合预期。\"}]"
+}

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "operations": {
+    "review": {
+      "description": "Reject missing, repeated or unknown CAN work orders. Keep unverified citations visible and write a review table, without reading any other files.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "cases": { "type": "array" },
+          "rows": { "type": "array" }
+        },
+        "required": ["cases","rows"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

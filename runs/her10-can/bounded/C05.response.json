@@ -1,0 +1,27 @@
+{
+  "name": "C05",
+  "status": 200,
+  "model": "Spark-X2.6-1.7B-Q4_K_M",
+  "finish": "stop",
+  "usage": {
+    "completion_tokens": 53,
+    "prompt_tokens": 351,
+    "total_tokens": 404,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 351,
+    "prompt_ms": 20539.649,
+    "prompt_per_token_ms": 58.51751851851852,
+    "prompt_per_second": 17.08889962043655,
+    "predicted_n": 53,
+    "predicted_ms": 14819.204,
+    "predicted_per_token_ms": 284.9846923076923,
+    "predicted_per_second": 3.5089604003022026
+  },
+  "elapsedMs": 35371,
+  "content": "[{\"id\":\"C05\",\"label\":\"DECODE\",\"quote\":\"原始时间戳最大间隔 11 ms\",\"next\":\"核对报警消失与原始时间戳间隔11 ms之间的关联，确认解码规则或字段解释是否符合实际数据。\"}]"
+}

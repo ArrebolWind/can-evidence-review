@@ -1,0 +1,4 @@
+batch rows, hits, pairs, quotes, missed reviews [8, 5, 1, 8, 1]
+bounded rows, hits, pairs, quotes, missed reviews [8, 3, 0, 8, 1]
+Independent score [3, 0, 8, 1, 8]
+8/8 worksheet rows match the input and model. 3 sheets, 2 filtered tables, editable decisions, no cached errors.

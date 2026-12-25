@@ -1,0 +1,27 @@
+{
+  "name": "C07",
+  "status": 200,
+  "model": "Spark-X2.6-1.7B-Q4_K_M",
+  "finish": "stop",
+  "usage": {
+    "completion_tokens": 102,
+    "prompt_tokens": 383,
+    "total_tokens": 485,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 383,
+    "prompt_ms": 23311.072,
+    "prompt_per_token_ms": 60.86441775456919,
+    "prompt_per_second": 16.42996083577795,
+    "predicted_n": 102,
+    "predicted_ms": 29688.792,
+    "predicted_per_token_ms": 293.9484356435644,
+    "predicted_per_second": 3.401957209980116
+  },
+  "elapsedMs": 53011,
+  "content": "[{\"id\":\"C07\",\"label\":\"DECODE\",\"quote\":\"独立抓包持续收到 0x284。相同两字节 FF FF，规范是有符号 16 位，上位机当前按无符号解成 65535。\",\"next\":\"核对原始数据解码规则与字段解释，确认负数场景下解码行为是否符合规范有符号 16 位及无符号解成 65535 的规则。\"}]"
+}

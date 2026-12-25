@@ -1,0 +1,16 @@
+{
+  "started": "2026-12-25T04:16:57.319Z",
+  "purpose": "post-hoc trial only",
+  "node": "v24.24.0",
+  "hashes": {
+    "cases.json": "6d4b942c3b5ba493eb60faee59bc1627d5b966e48d0a804ac637ddd2f6a458b2",
+    "prompt.txt": "9eb25567cf162931df388d35f5490fd63e273f0808fbe8d0584838f93f6c7413",
+    "evidence.txt": "bf3d87dc92f3aedb8b5d64adc1b5caf192b25488b15711f1d441fc55de69fc3e",
+    "exploration.md": "8f042d081214512f7623033b6c9ee3103909fdb8eff2de74fcae8e42ad45f321",
+    "explore.mjs": "0f92e23940781593952f2f1c380904887fcb53efbdf519c9a5c0e27784a406f8",
+    "check.mjs": "167db44a5363d5c9e151ce257f8faa1fdd65d17726b31bf49cb04740664de3fd",
+    "gold.json": "b2009a07e82189c7dc22f7434aad6d4734faea87ef910352e938f2afee6bb4ed",
+    "skill/review.py": "860994c1c822f1d61f7686beba6e381e90b03d0f5ba0f63de3ade4c1c922693d",
+    "harness.mjs": "b8ff27522572c0eb997bc64e97a5236ac97119d01923e414f965a785fe137742"
+  }
+}

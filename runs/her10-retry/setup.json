@@ -1,0 +1,17 @@
+{
+  "started": "2026-12-25T04:20:38.474Z",
+  "purpose": "single post-hoc schema retry",
+  "node": "v24.24.0",
+  "hashes": {
+    "retry.mjs": "d6c7f8c10284c98b6c19cfddf6191c71a3213c73b225b2b6b5636e57d506f691",
+    "retry.md": "8a4b9edb340ee47147aaa9cf1b952789ccfd54ea5d8f28ec3f51f849d38eb402",
+    "cases.json": "6d4b942c3b5ba493eb60faee59bc1627d5b966e48d0a804ac637ddd2f6a458b2",
+    "check.mjs": "167db44a5363d5c9e151ce257f8faa1fdd65d17726b31bf49cb04740664de3fd",
+    "harness.mjs": "b8ff27522572c0eb997bc64e97a5236ac97119d01923e414f965a785fe137742",
+    "gold.json": "b2009a07e82189c7dc22f7434aad6d4734faea87ef910352e938f2afee6bb4ed",
+    "skill/review.py": "860994c1c822f1d61f7686beba6e381e90b03d0f5ba0f63de3ade4c1c922693d",
+    "runs/her10-evidence/request.json": "145a15fa687d222136cc3283368685914daeb443e722575a96c8bf1b01ef68fb",
+    "runs/her10-evidence/response.json": "03667dd04ad0e8db95a502ece24d0c59ae65310af79905caff1b75af5edaf766",
+    "runs/her10-evidence/status.json": "e8a51c5bd166b2dccfba304389ed8933e14cc0a0f76eab4e8989fa1e20f61963"
+  }
+}

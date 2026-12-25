@@ -1,0 +1,16 @@
+✔ Synthetic oracle only, not model output (5.7954ms)
+✔ Unsupported evidence and unjustified certainty must surface (1.4172ms)
+✔ The delivery gate rejects invalid artifacts (1.9713ms)
+✔ all candidate quotes are contiguous, including each uncut note (2.9889ms)
+Injected control: Delivery check:
+- empty.xlsx is empty. Correct it, regenerate the file at the same path, and publish it with artifact.
+✔ Harness rejects an empty workbook and accepts its non-empty review table (563.9586ms)
+✔ Harness preflight blocks incorrect IDs, missing records and unexpected fields (672.0162ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1647.1128

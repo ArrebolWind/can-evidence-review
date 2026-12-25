@@ -1,0 +1,22 @@
+{
+  "arm": "bounded",
+  "gate": {
+    "module": "registerArtifactTool + registerDeliveryGate",
+    "published": [
+      {
+        "path": "predictions.json",
+        "size": 2632
+      },
+      {
+        "path": "review.md",
+        "size": 3994
+      }
+    ],
+    "accepted": true,
+    "findings": []
+  },
+  "sha256": "d439a2443bf7e03c0a6f21163983932e256af936d1f3799994b164c7ac56c8b4",
+  "humanReviewed": false,
+  "validatedRows": 8,
+  "loadMs": 3554
+}

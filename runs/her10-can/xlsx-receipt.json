@@ -1,0 +1,52 @@
+{
+  "module": "registerArtifactTool + registerDeliveryGate",
+  "published": [
+    {
+      "path": "review.md",
+      "size": 3994
+    },
+    {
+      "path": "predictions.json",
+      "size": 2632
+    },
+    {
+      "path": "CAN-review.xlsx",
+      "size": 15797
+    }
+  ],
+  "accepted": true,
+  "findings": [],
+  "workbookSha256": "5a1a829aa35a7df27f476ace6b1190088ce208b3a8677c2f9b0a59ac26f546a0",
+  "reopenedRows": 8,
+  "score": [
+    3,
+    0,
+    8,
+    1,
+    8
+  ],
+  "testChangesNotSaved": [
+    {
+      "cellAddress": "J13",
+      "choice": "REVIEW",
+      "counts": [
+        8,
+        7,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "cellAddress": "J8",
+      "choice": "BUS",
+      "counts": [
+        8,
+        6,
+        1,
+        0,
+        1
+      ]
+    }
+  ]
+}

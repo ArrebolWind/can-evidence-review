@@ -1,0 +1,36 @@
+{
+  "node": "v24.24.0",
+  "harness": "241b2d51e9c5c8c6a12287e90ab6e1eddf0f18a6",
+  "model": "XHToken/Spark-X2.6-1.7B-GGUF",
+  "revision": "547ea7e236a6021ff027eab8e393f1bc38b6de81",
+  "gateway": "createEdgeModelGateway",
+  "routing": "loopback only",
+  "sampling": {
+    "temperature": 0,
+    "topP": 1,
+    "topK": 1,
+    "presencePenalty": 0
+  },
+  "parameters": {
+    "model": "Spark-X2.6-1.7B-Q4_K_M",
+    "max_tokens": 1600,
+    "seed": 8126,
+    "stream": false,
+    "cache_prompt": false,
+    "reasoning_effort": "none",
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "hashes": {
+    "cases.json": "6d4b942c3b5ba493eb60faee59bc1627d5b966e48d0a804ac637ddd2f6a458b2",
+    "prompt.txt": "9eb25567cf162931df388d35f5490fd63e273f0808fbe8d0584838f93f6c7413",
+    "check.mjs": "167db44a5363d5c9e151ce257f8faa1fdd65d17726b31bf49cb04740664de3fd",
+    "gold.json": "b2009a07e82189c7dc22f7434aad6d4734faea87ef910352e938f2afee6bb4ed",
+    "protocol.md": "072d1f1614a799bc1e40e1f8c1293d182495b521a891715c2a7bac3a992c46e5",
+    "skill/review.py": "860994c1c822f1d61f7686beba6e381e90b03d0f5ba0f63de3ade4c1c922693d",
+    "infer.mjs": "b5598126a3d1fd06744901d0c7384bbe1c1981ea11abf5995717a2f43167bc4e",
+    "harness.mjs": "b8ff27522572c0eb997bc64e97a5236ac97119d01923e414f965a785fe137742"
+  },
+  "started": "2026-12-25T04:07:23.506Z"
+}

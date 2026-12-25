@@ -1,0 +1,43 @@
+{
+  "name": "bounded",
+  "requests": 8,
+  "inferenceWallMs": 345496,
+  "errors": [],
+  "skill": {
+    "module": "StructuredSkillExecutor",
+    "operation": "review",
+    "authorization": [
+      {
+        "tool": "write",
+        "targets": [
+          "predictions.json",
+          "review.md"
+        ]
+      }
+    ],
+    "rows": 8,
+    "matched": 8,
+    "needs_evidence": [
+      "C06"
+    ],
+    "files": [
+      "predictions.json",
+      "review.md"
+    ]
+  },
+  "gate": {
+    "module": "registerArtifactTool + registerDeliveryGate",
+    "published": [
+      {
+        "path": "review.md",
+        "size": 3994
+      },
+      {
+        "path": "predictions.json",
+        "size": 2632
+      }
+    ],
+    "accepted": true,
+    "findings": []
+  }
+}

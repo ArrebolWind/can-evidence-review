@@ -1,0 +1,27 @@
+{
+  "name": "C03",
+  "status": 200,
+  "model": "Spark-X2.6-1.7B-Q4_K_M",
+  "finish": "stop",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 349,
+    "total_tokens": 427,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 349,
+    "prompt_ms": 20431.663,
+    "prompt_per_token_ms": 58.54344699140401,
+    "prompt_per_second": 17.081331069330968,
+    "predicted_n": 78,
+    "predicted_ms": 20587.98,
+    "predicted_per_token_ms": 267.37636363636364,
+    "predicted_per_second": 3.7400463765750698
+  },
+  "elapsedMs": 41030,
+  "content": "[{\"id\":\"C03\",\"label\":\"DECODE\",\"quote\":\"程序每 100 ms 写一行零，没记录报文 ID 和原始字节。程序也可能在取不到数据时填零。\",\"next\":\"核对解码规则与字段解释，确认零值是否对应解码规则或字段解释不符，以验证原始数据解码是否符合预期。\"}]"
+}

@@ -1,0 +1,8 @@
+{
+  "utc": "2026-12-25T04:07:47.9825323+00:00",
+  "process": "llama-server",
+  "priority": "BelowNormal",
+  "affinity_mask": 3145728,
+  "working_set_bytes": 1994801152,
+  "available_physical_memory_kib": 6991416
+}

@@ -1,0 +1,27 @@
+{
+  "name": "C08",
+  "status": 200,
+  "model": "Spark-X2.6-1.7B-Q4_K_M",
+  "finish": "stop",
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 368,
+    "total_tokens": 445,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 368,
+    "prompt_ms": 21844.615,
+    "prompt_per_token_ms": 59.36036684782609,
+    "prompt_per_second": 16.846257075256304,
+    "predicted_n": 77,
+    "predicted_ms": 21194.638,
+    "predicted_per_token_ms": 278.87681578947365,
+    "predicted_per_second": 3.585812600337878
+  },
+  "elapsedMs": 43051,
+  "content": "[{\"id\":\"C08\",\"label\":\"DECODE\",\"quote\":\"独立抓包中其他 ID 一直在更新，0x284 从第 6 秒起完全中断。屏幕上的负数是断流前最后一帧的缓存。\",\"next\":\"核对解码规则与字段解释，确认负数与断流缓存的对应关系是否符合预期。\"}]"
+}

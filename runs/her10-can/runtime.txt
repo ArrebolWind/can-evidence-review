@@ -1,0 +1,25 @@
+{
+  "gguf_version": 3,
+  "tensor_count": 227,
+  "tensor_types": {
+    "8": 29,
+    "0": 57,
+    "30": 29,
+    "14": 28,
+    "12": 84
+  },
+  "metadata": {
+    "general.architecture": "spark2_5",
+    "general.name": "Dense F32",
+    "general.size_label": "2.0B",
+    "spark2_5.block_count": 28,
+    "spark2_5.context_length": 1048576,
+    "general.quantization_version": 2,
+    "general.file_type": 15
+  },
+  "runtime": [
+    "version: 1.2.0-dev (build 13368, commit 7b923e60a)",
+    "built with Clang 22.1.8 for Windows x86_64"
+  ],
+  "mapping": "https://github.com/ggml-org/llama.cpp/blob/b13368/include/llama.h"
+}

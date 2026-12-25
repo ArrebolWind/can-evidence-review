@@ -1,0 +1,26 @@
+{
+  "status": 200,
+  "model": "Spark-X2.6-1.7B-Q4_K_M",
+  "elapsedMs": 169323,
+  "usage": {
+    "completion_tokens": 399,
+    "prompt_tokens": 838,
+    "total_tokens": 1237,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 838,
+    "prompt_ms": 50334.857,
+    "prompt_per_token_ms": 60.06546181384249,
+    "prompt_per_second": 16.648502646982784,
+    "predicted_n": 399,
+    "predicted_ms": 118926.802,
+    "predicted_per_token_ms": 298.81106030150755,
+    "predicted_per_second": 3.346596337468151
+  },
+  "finish": "stop",
+  "content": "[{\"id\":\"C01\",\"label\":\"VIEW\",\"quote\":\"关闭仪表里的筛选后就恢复显示了\",\"next\":\"核对筛选开关与显示恢复对照记录\"},{\"id\":\"C02\",\"label\":\"BUS\",\"quote\":\"独立记录仪也连续 2 秒没有收到 0x181\",\"next\":\"确认独立记录仪中断与同期正常帧的对照\"},{\"id\":\"C03\",\"label\":\"REVIEW\",\"quote\":\"程序每 100 ms 写一行零，没记录报文 ID 和原始字节\",\"next\":\"核对程序取数与零值填充的原始证据\"},{\"id\":\"C04\",\"label\":\"DECODE\",\"quote\":\"记录仪里的 0x181 载荷随转速变化，同一段原始数据切换到正确版本的 DBC 后，转速曲线恢复了\",\"next\":\"核对 DBC 版本与载荷字段解释对照\"},{\"id\":\"C05\",\"label\":\"VIEW\",\"quote\":\"切换到原速回放，原始时间戳最大间隔 11 ms，报警消失\",\"next\":\"核对原速回放条件与报警消失的对照记录\"},{\"id\":\"C06\",\"label\":\"REVIEW\",\"quote\":\"记录仪接在实际运行的台架上。只看到一条上位机报警截图，没有原始时间戳，记录仪文件还没导出\",\"next\":\"补查实际运行台架与报警截图的原始数据\"},{\"id\":\"C07\",\"label\":\"DECODE\",\"quote\":\"相同两字节 FF FF，规范是有符号 16 位，上位机当前按无符号解成 65535\",\"next\":\"核对规范与无符号解法对照的字段解释\"},{\"id\":\"C08\",\"label\":\"REVIEW\",\"quote\":\"独立抓包中其他 ID 一直在更新，0x284 从第 6 秒起完全中断\",\"next\":\"核对屏幕缓存与抓包中断的对照证据\"}\"]"
+}

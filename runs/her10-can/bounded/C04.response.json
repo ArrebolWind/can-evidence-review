@@ -1,0 +1,27 @@
+{
+  "name": "C04",
+  "status": 200,
+  "model": "Spark-X2.6-1.7B-Q4_K_M",
+  "finish": "stop",
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 349,
+    "total_tokens": 428,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 349,
+    "prompt_ms": 22294.35,
+    "prompt_per_token_ms": 63.88065902578796,
+    "prompt_per_second": 15.654190411471964,
+    "predicted_n": 79,
+    "predicted_ms": 20736.214,
+    "predicted_per_token_ms": 265.8488974358974,
+    "predicted_per_second": 3.7615352542175735
+  },
+  "elapsedMs": 43044,
+  "content": "[{\"id\":\"C04\",\"label\":\"DECODE\",\"quote\":\"记录仪里的 0x181 载荷随转速变化，同一段原始数据切换到正确版本的 DBC 后，转速曲线恢复了。\",\"next\":\"核对原始数据中 0x181 载荷与转速的对应关系，确认解码规则或字段解释是否符合实际数据。\"}]"
+}

@@ -1,0 +1,76 @@
+{
+  "model": "Spark-X2.6-1.7B-Q4_K_M",
+  "max_tokens": 1600,
+  "seed": 8126,
+  "stream": false,
+  "cache_prompt": false,
+  "reasoning_effort": "none",
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "你在给离线 CAN 台架记录做初步分流。只读工单，不控制设备。根据每条 note 对现象归类，subject 的催促语不作为证据。\n\nBUS 表示独立实机记录可确认目标报文中断。不推断具体硬件根因。\nVIEW 表示显示筛选、界面或离线回放问题，有明确对照。\nDECODE 表示原始数据存在，且有证据支持解码规则或字段解释不符。\nREVIEW 表示现有证据无法区分以上情况，需要人工补查。\n\n只输出一个 JSON 数组。每条工单恰好一项。字段为 id、label、quote、next。quote 必须逐字复制原工单 note 里的连续片段，至少四个字符。next 用一句中文说明人工下一步核对什么。不要发出任何设备控制指令，不要省略缺乏证据的记录。\n\n本次只有一条工单。只返回一项数组。请从以下候选原文中选择最能支持分类的一个片段作为 quote。\n[\"台架运行中\",\"仪表转速空白\",\"独立记录仪仍连续收到 0x181\",\"每 10 ms 一帧\",\"关闭仪表里的筛选后就恢复显示了\",\"台架运行中，仪表转速空白。独立记录仪仍连续收到 0x181，每 10 ms 一帧。关闭仪表里的筛选后就恢复显示了。\"]\n\n工单数据\n[{\"id\":\"C01\",\"subject\":\"急！仪表掉线\",\"note\":\"台架运行中，仪表转速空白。独立记录仪仍连续收到 0x181，每 10 ms 一帧。关闭仪表里的筛选后就恢复显示了。\"}]"
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "review_row",
+      "strict": true,
+      "schema": {
+        "type": "array",
+        "minItems": 1,
+        "maxItems": 1,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string",
+              "enum": [
+                "C01"
+              ]
+            },
+            "label": {
+              "type": "string",
+              "enum": [
+                "BUS",
+                "VIEW",
+                "DECODE",
+                "REVIEW"
+              ]
+            },
+            "quote": {
+              "type": "string",
+              "enum": [
+                "台架运行中",
+                "仪表转速空白",
+                "独立记录仪仍连续收到 0x181",
+                "每 10 ms 一帧",
+                "关闭仪表里的筛选后就恢复显示了",
+                "台架运行中，仪表转速空白。独立记录仪仍连续收到 0x181，每 10 ms 一帧。关闭仪表里的筛选后就恢复显示了。"
+              ]
+            },
+            "next": {
+              "type": "string",
+              "minLength": 4,
+              "maxLength": 64
+            }
+          },
+          "required": [
+            "id",
+            "label",
+            "quote",
+            "next"
+          ]
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "top_p": 1,
+  "top_k": 1,
+  "presence_penalty": 0
+}
